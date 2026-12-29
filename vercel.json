@@ -2,6 +2,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "jayasaisrikar.xyz" }], "destination": "https://www.jayasaisrikar.xyz/:path*", "permanent": true },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/profile/index.html", "destination": "/profile", "permanent": true }
   ],

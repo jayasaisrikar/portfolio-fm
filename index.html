@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0b0d">
 <meta name="description" content="Jaya Sai Srikar, AI engineer and full-stack developer from Vizag, India.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23ff4c32%22%2F%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%230b0b0d%22%20stroke-width%3D%225.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20d%3D%22M29%2019v19a7%207%200%200%201-14%200m34-16c-2-2-4-3-7-3-4%200-7%202-7%206%200%208%2015%205%2015%2013%200%204-3%207-8%207-3%200-6-1-8-4%22%2F%3E%3C%2Fsvg%3E">
 <title>Jaya Sai Srikar · Portfolio</title>
 <style>
 
@@ -27,7 +28,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 ::selection { background: var(--accent); color: #090909; }
 .site-header { position: absolute; z-index: 5; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem var(--gutter); }
-.monogram { display: grid; place-items: center; width: 2.65rem; height: 2.65rem; border: 1px solid var(--line); border-radius: 50%; font-weight: 700; }
+.monogram { display: block; width: 2.65rem; height: 2.65rem; }
+.monogram svg { display: block; width: 100%; height: 100%; }
 .site-header nav,.footer-links { display: flex; gap: clamp(1rem,4vw,2.5rem); align-items: center; }
 .site-header nav a,.site-header nav button { font-size: .875rem; color: var(--foreground); }
 .site-header a:hover,.site-header button:hover,.footer-link:hover,.back-top:hover { color: var(--accent); }
@@ -113,7 +115,7 @@ dialog h2 { font-size: 2.5rem; letter-spacing: -.04em; }
 </head>
 <body>
 <header class="site-header">
-    <a class="monogram" href="#top" aria-label="Jaya Sai Srikar, home">JS</a>
+    <a class="monogram" href="#top" aria-label="Jaya Sai Srikar, home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#ff4c32"/><path fill="none" stroke="#0b0b0d" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" d="M29 19v19a7 7 0 0 1-14 0m34-16c-2-2-4-3-7-3-4 0-7 2-7 6 0 8 15 5 15 13 0 4-3 7-8 7-3 0-6-1-8-4"/></svg></a>
     <nav aria-label="Main">
         <a href="#story">Story</a>
         <a href="#projects">Projects</a>
